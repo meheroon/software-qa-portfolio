@@ -1,0 +1,53 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code local settings
+.vscode/
+
+# Node dependencies
+node_modules/
+
+# Build files
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Sensitive QA evidence
+private/
+confidential/
+production-data/
+raw-logs/
+
+# Large video evidence
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
